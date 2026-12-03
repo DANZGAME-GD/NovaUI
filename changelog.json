@@ -46,5 +46,8 @@
         "Fixed: Search Button",
         "Adjustment: Moving Some Button Info And Replacing Sprite",
         "Adjustment: Complete Text"
+    ],
+    "1.8.1": [
+        "Support Geometry Dash 2.20" 
     ]
 }

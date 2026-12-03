@@ -761,7 +761,7 @@
                                                                             "id": "version",
                                                                             "attributes": {
                                                                                 "font": "bigFont.fnt",
-                                                                                "text": "v1.8.0",
+                                                                                "text": "v1.8.1",
                                                                                 "scale": 0.4,
                                                                                 "position": {
                                                                                     "anchor": "top-center",
@@ -3520,6 +3520,11 @@
                     }
                 },
                 "more-games-menu": {
+                    "attributes": {
+                        "remove": true
+                    }
+                },
+                "news-menu": {
                     "attributes": {
                         "remove": true
                     }
