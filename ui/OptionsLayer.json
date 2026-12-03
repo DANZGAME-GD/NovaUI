@@ -516,7 +516,8 @@
                                                 "anchor": "center-left",
                                                 "x": 75,
                                                 "y": 0
-                                            }
+                                            },
+                                            "visible": false
                                         },
                                         "children": {
                                             "index": [
@@ -548,6 +549,65 @@
                                                     "attributes": {
                                                         "font": "Danz_asset/font/united_colony.fnt",
                                                         "text": "Songs",
+                                                        "scale": 0.6,
+                                                        "position": {
+                                                            "anchor": "center-left",
+                                                            "x": 33,
+                                                            "y": 0
+                                                        },
+                                                        "anchor-point": {
+                                                            "x": 0,
+                                                            "y": 0.5
+                                                        }
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    "parental-button": {
+                                        "attributes": {
+                                            "scale": 0.8,
+                                            "base-scale": 0.8,
+                                            "content-size": {
+                                                "width": 152,
+                                                "height": 30
+                                            },
+                                            "position": {
+                                                "anchor": "center-left",
+                                                "x": 75,
+                                                "y": 0
+                                            }
+                                        },
+                                        "children": {
+                                            "index": [
+                                                {
+                                                    "type": "ButtonSprite",
+                                                    "index": 0,
+                                                    "attributes": {
+                                                        "remove": true
+                                                    }
+                                                }
+                                            ],
+                                            "new": [
+                                                {
+                                                    "type": "CCSprite",
+                                                    "id": "icon",
+                                                    "attributes": {
+                                                        "sprite": "Danz_asset/kite.png",
+                                                        "position": {
+                                                            "anchor": "center-left",
+                                                            "x": 15,
+                                                            "y": 0
+                                                        },
+                                                        "scale": 0.45
+                                                    }
+                                                },
+                                                {
+                                                    "type": "CCLabelBMFont",
+                                                    "id": "parent",
+                                                    "attributes": {
+                                                        "font": "Danz_asset/font/united_colony.fnt",
+                                                        "text": "Parent",
                                                         "scale": 0.6,
                                                         "position": {
                                                             "anchor": "center-left",
