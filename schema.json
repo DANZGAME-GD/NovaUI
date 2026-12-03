@@ -357,7 +357,8 @@
                 "onTreasureRoom",
                 "onWeeklyLevel",
                 "onShards",
-                "onShop"
+                "onShop",
+                "onNews"
               ]
             }
           }
